@@ -4,7 +4,7 @@ export function Avenry() {
   return (
     <article className="project feature" data-category="AI / Research" id="avenry">
     <div className="eyebrow">
-    <span>01 / AI &amp; GEOSPATIAL</span>
+    
     <span>Active development</span>
     </div>
     <h3>Avenry — AI &amp; Geospatial Intelligence Platform</h3>
@@ -33,48 +33,15 @@ export function Avenry() {
     <details className="case-details">
     <summary>Explore technical implementation</summary>
     <div className="avenry-tech">
-    <div>
-    <h4>Software architecture</h4>
-    <p>Modular React and TypeScript single-page application with state-driven navigation, reusable components, lazy loading and asynchronous data retrieval.</p>
-    </div>
-    <div>
-    <h4>Satellite data integration</h4>
-    <p>NASA ASF API integration for spatial and temporal queries of Sentinel-1 SAR acquisition metadata.</p>
-    </div>
-    <div>
-    <h4>Machine learning</h4>
-    <p>PyTorch U-Net semantic segmentation of surface water using dual-channel radar inputs, preprocessing, normalization and model training workflows.</p>
-    </div>
-    <div>
-    <h4>AI evaluation</h4>
-    <p>Pixel-level IoU, Dice/F1, precision, recall, specificity and confusion matrices; interactive threshold testing and event-disjoint evaluation methods.</p>
-    </div>
-    <div>
-    <h4>Geospatial engineering</h4>
-    <p>MapLibre GL geographic visualization and Python workflows exploring spatial change detection, infrastructure exposure and water-area calculations.</p>
-    </div>
-    <div>
-    <h4>Backend engineering</h4>
-    <p>FastAPI and REST API workflows for analysis requests, model metadata and structured results.</p>
-    </div>
-    <div>
-    <h4>Browser-based computing</h4>
-    <p>Client-side mask evaluation, ONNX inference infrastructure, IndexedDB persistence and downloadable research reports.</p>
-    </div>
-    <div>
-    <h4>Deployment</h4>
-    <p>Vercel-hosted application with GitHub version control and automated deployment workflows.</p>
-    </div>
-    </div>
-    </details>
-    <h4>Ongoing engineering and research</h4>
-    <p>I am expanding Avenry toward cloud-native infrastructure, automated satellite imagery processing, scalable ML inference and reproducible environmental intelligence workflows.</p>
-    <p>The research interface and interactive evaluation features are available online. I’m still working on production satellite inference and broader model validation. Satellite acquisition records are not flood detections, and the platform is not an emergency warning service.</p>
-    </div>
+<div><h4>Frontend and satellite data</h4><p>React and TypeScript interface for searching Sentinel-1 records through NASA ASF and exploring them with MapLibre.</p></div>
+<div><h4>Machine learning</h4><p>Trained a PyTorch U-Net using dual-channel radar inputs. Evaluated segmentation with IoU, Dice/F1, precision and recall across separate events.</p></div>
+<div><h4>Backend and deployment</h4><p>FastAPI endpoints, ONNX inference infrastructure, browser persistence and Vercel deployment.</p></div>
+</div></details>
+    <p>The research interface and evaluation tools are live. Production satellite inference and broader model validation are still in development.</p></div>
     <div className="tags">
     <span className="tag">Python</span>
     <span className="tag">TypeScript</span>
-    <span className="tag">React</span>
+    <span className="tag">React.js</span>
     <span className="tag">FastAPI</span>
     <span className="tag">PyTorch</span>
     <span className="tag">U-Net</span>
@@ -96,40 +63,10 @@ export function PriorityOS() {
   return (
     <article className="project " data-category="Software systems">
     <div className="eyebrow">
-    <span>02 / Software systems</span>
+    
     <span>In development</span>
     </div>
-    <figure className="case-visual">
-    <svg viewBox="0 0 640 290" role="img" aria-label="Personal productivity platform, illustrative diagram" xmlns="http://www.w3.org/2000/svg">
-    <rect width="640" height="290" rx="12" fill="#15111e"/>
-    <g fontFamily="ui-monospace,monospace" fontSize="12" fill="#e0d4f5">
-    <rect x="35" y="32" width="570" height="226" rx="12" fill="#171425" stroke="#65547c"/>
-    <rect x="45" y="42" width="122" height="206" rx="7" fill="#252037"/>
-    <text x="60" y="65" fontSize="15" fill="#f3b5ce">PriorityOS</text>
-    <rect x="55" y="83" width="102" height="29" rx="4" fill="#312840"/>
-    <text x="67" y="102">Overview</text>
-    <rect x="55" y="121" width="102" height="29" rx="4" fill="#59405e"/>
-    <text x="67" y="140">My tasks</text>
-    <rect x="55" y="159" width="102" height="29" rx="4" fill="#312840"/>
-    <text x="67" y="178">Planning</text>
-    <text x="186" y="66" fontSize="15">TASK WORKSPACE</text>
-    <rect x="185" y="82" width="400" height="35" rx="6" fill="#282137" stroke="#493855"/>
-    <rect x="198" y="92" width="14" height="14" rx="3" stroke="#f3b5ce" fill="none"/>
-    <text x="224" y="105">Review API tests</text>
-    <circle cx="566" cy="99" r="4" fill="#b9a6f4"/>
-    <rect x="185" y="129" width="400" height="35" rx="6" fill="#282137" stroke="#493855"/>
-    <rect x="198" y="139" width="14" height="14" rx="3" stroke="#f3b5ce" fill="none"/>
-    <text x="224" y="152">Organize project tasks</text>
-    <circle cx="566" cy="146" r="4" fill="#b9a6f4"/>
-    <rect x="185" y="176" width="400" height="35" rx="6" fill="#282137" stroke="#493855"/>
-    <rect x="198" y="186" width="14" height="14" rx="3" stroke="#f3b5ce" fill="none"/>
-    <text x="224" y="199">Prepare next milestone</text>
-    <circle cx="566" cy="193" r="4" fill="#b9a6f4"/>
-    <text x="186" y="240">REACT UI    FASTAPI    POSTGRESQL SCHEMA</text>
-    </g>
-    </svg>
-    <figcaption>FULL STACK / TASK MANAGEMENT · Concept illustration, not an application screenshot</figcaption>
-    </figure>
+    
     <h3>PriorityOS</h3>
     <div className="case-copy">
     <h4>What it is</h4>
@@ -140,7 +77,7 @@ export function PriorityOS() {
     <h4>My contribution</h4>
     <p>I developed the React and TypeScript task dashboard, implemented create, edit and delete operations through FastAPI REST endpoints, and wrote pytest API tests. I also designed a Supabase PostgreSQL schema and row-level security policies to support per-user data access.</p>
     <h4>Current status</h4>
-    <p>The task-management interface and API are built. Database integration and additional intelligent planning features should be treated as ongoing development unless separately demonstrated.</p>
+    <p>The task-management interface and API are built. Database integration and intelligent planning are still in development.</p>
     </div>
     </details>
     </div>
@@ -165,8 +102,8 @@ export function AidTech() {
   return (
     <article className="project " data-category="AI / Research">
     <div className="eyebrow">
-    <span>03 / AI / Research</span>
-    <span>2024 · Top-Five Finalist · Audience Choice Award</span>
+    
+    <span>2024</span>
     </div>
     <figure className="case-visual" hidden>
     <a href="./aidtech-dashboard.webp" target="_blank" rel="noopener">
@@ -199,7 +136,7 @@ export function AidTech() {
     <ul>
     <li>Python and MongoDB backend development.</li>
     <li>Agentic AI integration and GPS-based verification for NGO communication and resource tracking.</li>
-    <li>Grainger Computing Innovation Prize 2024 — Top 5 Finalist and Audience Choice Award.</li>
+    
     </ul>
     </details>
     <div className="tags">
@@ -216,38 +153,10 @@ export function PropertyDatabase() {
   return (
     <article className="project " data-category="Software systems">
     <div className="eyebrow">
-    <span>04 / Software systems</span>
+    
     <span>Built</span>
     </div>
-    <figure className="case-visual">
-    <svg viewBox="0 0 640 290" role="img" aria-label="Relational property records, illustrative diagram" xmlns="http://www.w3.org/2000/svg">
-    <rect width="640" height="290" rx="12" fill="#15111e"/>
-    <g fontFamily="ui-monospace,monospace" fontSize="12" fill="#e0d4f5">
-    <rect x="50" y="65" width="230" height="150" rx="10" fill="#211b30" stroke="#786493"/>
-    <rect x="50" y="65" width="230" height="35" rx="10" fill="#59405e"/>
-    <text x="65" y="87">PROPERTIES</text>
-    <text x="65" y="125">property_id</text>
-    <path d="M62 133h206" stroke="#453752"/>
-    <text x="65" y="154">property details</text>
-    <path d="M62 162h206" stroke="#453752"/>
-    <text x="65" y="183">search / update</text>
-    <path d="M62 191h206" stroke="#453752"/>
-    <rect x="360" y="65" width="230" height="150" rx="10" fill="#211b30" stroke="#786493"/>
-    <rect x="360" y="65" width="230" height="35" rx="10" fill="#59405e"/>
-    <text x="375" y="87">CUSTOMERS</text>
-    <text x="375" y="125">customer_id</text>
-    <path d="M372 133h206" stroke="#453752"/>
-    <text x="375" y="154">customer details</text>
-    <path d="M372 162h206" stroke="#453752"/>
-    <text x="375" y="183">create / update</text>
-    <path d="M372 191h206" stroke="#453752"/>
-    <path d="M280 138H360" stroke="#f3b5ce" strokeWidth="2" strokeDasharray="4 5"/>
-    <text x="320" y="125" textAnchor="middle" fontSize="10">SQL</text>
-    <text x="320" y="246" textAnchor="middle">PYTHON APPLICATION / RELATIONAL DATA</text>
-    </g>
-    </svg>
-    <figcaption>DATABASE SYSTEMS / CRUD · Concept illustration, not an application screenshot</figcaption>
-    </figure>
+    
     <h3>Real Estate Property Database</h3>
     <div className="case-copy">
     <p>The real estate property database is a structured record-management application for organizing property and customer information. It replaces disconnected records with searchable, maintainable relational data.</p>
@@ -288,7 +197,7 @@ export function Projects() {
   const [category, setCategory] = useState('All');
   const visible = projects.filter(project => category === 'All' || project.category === category);
   return (
-    <section id="work"><h2>Projects</h2><p className="intro">A few projects I’ve worked on, including some I’m still building.</p><div className="award"><div><div className="eyebrow">2024</div><h3>Grainger Computing Innovation Prize</h3><p>Top-five finalist · Audience Choice Award</p></div></div>
+    <section id="work"><h2>Projects</h2><p className="intro">A few projects I’ve worked on, including some I’m still building.</p>
       <div className="filters" aria-label="Filter projects">
         {categories.map(item => <button key={item} type="button" aria-pressed={category === item} onClick={() => setCategory(item)}>{item}</button>)}
       </div>
