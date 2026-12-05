@@ -17,13 +17,13 @@ export function Avenry() {
     <div className="avenry-gallery">
     <figure>
     <a href="./avenry-overview.webp" target="_blank" rel="noopener">
-    <img src="./avenry-overview.webp" alt="Avenry workspace showing Sentinel-1 search and map" decoding="async" onError={event = /> { event.currentTarget.closest("figure").hidden = true; }}>
+    <img src="./avenry-overview.webp" alt="Avenry workspace showing Sentinel-1 search and map" decoding="async" onError={event => { event.currentTarget.closest("figure").hidden = true; }} />
     </a>
     <figcaption>Search Sentinel-1 scenes by region and date, then explore the map.</figcaption>
     </figure>
     <figure>
     <a href="./avenry-observations.webp" target="_blank" rel="noopener">
-    <img src="./avenry-observations.webp" alt="Avenry satellite acquisition records" decoding="async" onError={event = /> { event.currentTarget.closest("figure").hidden = true; }}>
+    <img src="./avenry-observations.webp" alt="Avenry satellite acquisition records" decoding="async" onError={event => { event.currentTarget.closest("figure").hidden = true; }} />
     </a>
     <figcaption>NASA acquisition records, with filtering and JSON export.</figcaption>
     </figure>
@@ -170,14 +170,14 @@ export function AidTech() {
     </div>
     <figure className="case-visual" hidden>
     <a href="./aidtech-dashboard.webp" target="_blank" rel="noopener">
-    <img src="./aidtech-dashboard.webp" alt="Original AidTech Innovators dashboard showing disaster heatmaps, NGO resource information and coordination" decoding="async" onLoad={event = /> { event.currentTarget.closest("figure").hidden = false; }} style={{"width":"100%","height":"auto","borderRadius":"7px","border":"1px solid var(--line)"}}>
+    <img src="./aidtech-dashboard.webp" alt="Original AidTech Innovators dashboard showing disaster heatmaps, NGO resource information and coordination" decoding="async" onLoad={event => { event.currentTarget.closest("figure").hidden = false; }} style={{"width":"100%","height":"auto","borderRadius":"7px","border":"1px solid var(--line)"}} />
     </a>
     <figcaption>Original AidTech dashboard — heatmaps, NGO resources and coordination.</figcaption>
     </figure>
     <h3>AidTech Innovators — AI-Powered Disaster Relief</h3>
     <figure className="case-visual" hidden>
     <a href="./aidtech-grainger-awards.webp" target="_blank" rel="noopener">
-    <img src="./aidtech-grainger-awards.webp" alt="Illinois Tech Grainger Computing Innovation Prize finalist certificate naming Nujhat Alam Mredula and AidTech Innovators, alongside Audience Choice Award certificate" loading="lazy" onLoad={event = /> { event.currentTarget.closest("figure").hidden = false; }} style={{"width":"100%","height":"auto","borderRadius":"10px"}}>
+    <img src="./aidtech-grainger-awards.webp" alt="Illinois Tech Grainger Computing Innovation Prize finalist certificate naming Nujhat Alam Mredula and AidTech Innovators, alongside Audience Choice Award certificate" decoding="async" onLoad={event => { event.currentTarget.closest("figure").hidden = false; }} style={{"width":"100%","height":"auto","borderRadius":"10px"}} />
     </a>
     <figcaption>Official finalist and Audience Choice Award certificates · November 7, 2024 · Illinois Tech, Chicago</figcaption>
     </figure>
