@@ -47,7 +47,7 @@ export function Hero() {
     <div className="social">
     <a href="https://github.com/INujhat">GitHub </a>
     <a href="https://www.linkedin.com/in/nujhatmredula/">LinkedIn </a>
-    </div></div><div className="highlights"><div className="highlight"><strong>200+</strong><span>students taught robotics and coding</span></div><div className="highlight"><strong>Top 5</strong><span>Grainger Computing Innovation Prize finalist</span></div></div></section>
+    </div></div><div className="highlights"><div className="highlight"><strong>350+</strong><span>students trained in robotics and programming</span></div><div className="highlight"><strong>Top 5</strong><span>Grainger Computing Innovation Prize finalist</span></div></div></section>
   );
 }
 
@@ -89,7 +89,7 @@ export function Experience() {
     <div>
     <h3>Robotics &amp; Programming Instructor</h3>
     <div className="org">NEXPLORE Enrichment</div>
-    <p>Taught 200+ K–12 students programming, Edison robotics and drone building; led 20+ Build-a-Bot activities.</p>
+    <p>Trained 350+ K–12 students in programming, robotics and drone development; led 20+ Build-a-Bot activities.</p>
     </div>
     </article>
 <article className="timeline">
