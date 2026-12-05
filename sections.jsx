@@ -47,7 +47,7 @@ export function Hero() {
     <div className="social">
     <a href="https://github.com/INujhat">GitHub </a>
     <a href="https://www.linkedin.com/in/nujhatmredula/">LinkedIn </a>
-    </div></div><div className="highlights"><div className="highlight"><strong>350+</strong><span>students trained in robotics and programming</span></div><div className="highlight"><strong>Top 5</strong><span>Grainger Computing Innovation Prize finalist</span></div></div></section>
+    </div></div><div className="highlights"><div className="highlight"><strong>350+</strong><span>Students trained in robotics and programming</span></div><div className="highlight"><strong>Top 5</strong><span>Grainger Computing Innovation Prize finalist</span></div></div></section>
   );
 }
 
