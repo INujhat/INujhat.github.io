@@ -57,7 +57,7 @@ export function About() {
 
 export function Skills() {
   return (
-    <section id="stack"><h2>Skills</h2><div className="skills stack-grid"><article className="skill"><h3>Languages</h3><p>Python, TypeScript, Java, SQL</p></article><article className="skill"><h3>AI &amp; ML</h3><p>PyTorch, Computer Vision, ONNX Runtime, RAG, OpenAI API</p></article><article className="skill"><h3>Full-stack &amp; backend</h3><p>React.js, FastAPI, REST APIs, PostgreSQL, MongoDB</p></article><article className="skill"><h3>Tools &amp; infrastructure</h3><p>Git, GitHub Actions, Docker, Linux, pytest, Vercel</p></article></div><p>Currently learning: AWS deployment and ML infrastructure.</p></section>
+    <section id="stack"><h2>Skills</h2><div className="skills stack-grid"><article className="skill"><h3>Frontend</h3><p>React.js, TypeScript</p></article><article className="skill"><h3>Backend</h3><p>Python, Java, FastAPI, PostgreSQL, MongoDB</p></article><article className="skill"><h3>AI &amp; ML</h3><p>PyTorch, Computer Vision, RAG</p></article><article className="skill"><h3>Tools</h3><p>Git, Docker, GitHub Actions</p></article></div></section>
   );
 }
 
