@@ -25,7 +25,7 @@ jobs:
       - run: npm run build
       - name: Copy original project screenshots
         run: |
-          for image in avenry-overview.webp avenry-observations.webp; do
+          for image in avenry-overview.webp avenry-observations.webp aidtech-dashboard.webp aidtech-grainger-awards.webp; do
             if [ -f "$image" ]; then cp "$image" dist/; fi
           done
       - uses: actions/configure-pages@v5
