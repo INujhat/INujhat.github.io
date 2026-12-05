@@ -1,19 +1,4 @@
 import React from 'react';
-function CodePreview() {
-  const code = 'const visible = projects.filter(project =>\n  category === "All" || project.category === category\n);\n\nreturn visible.map(project => (\n  <ProjectCard key={project.id} {...project} />\n));';
-  const [count, setCount] = React.useState(code.length);
-  React.useEffect(() => {
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) setCount(0);
-  }, []);
-  React.useEffect(() => {
-    if (count >= code.length) return;
-    const timer = setTimeout(() => setCount(n => Math.min(n + 2, code.length)), 35);
-    return () => clearTimeout(timer);
-  }, [count]);
-  return <div className="code-preview"><div className="editor-title"><span>React · Project filtering</span><button type="button" onClick={() => setCount(count < code.length ? code.length : 0)}>{count < code.length ? 'Show code' : 'Replay'}</button></div><pre aria-hidden="true"><code>{code.slice(0,count)}{count < code.length && <span className="typing-caret"/>}</code></pre><span className="sr-only">{code}</span><div className="editor-footer">A simplified example of React project filtering.</div></div>;
-}
-
-
 export function Header() {
   return (
     <header>
@@ -37,7 +22,7 @@ export function Hero() {
     <div className="hero-main">
     <h1>Nujhat Alam Mredula</h1>
     <h2>AI · Backend Engineering · Software Systems</h2>
-    <p>I enjoy building software and exploring how technology works.</p>
+    
     <div className="actions">
     <a className="primary" href="#work">View projects </a>
     <a className="secondary" href="./resume.html">Resume </a>
@@ -53,8 +38,7 @@ export function Hero() {
 
 export function About() {
   return (
-    <section id="about" className="about-section">
-    <div className="about-layout"><div><h2>Hey, I’m Nujhat.</h2><p>I’m a Computer Science senior at Illinois Tech. I enjoy building software, learning how things work and exploring AI, backend systems and cloud infrastructure.</p><p>I’m also curious about processors, microcontrollers and gadgets. Outside tech, I love The Big Bang Theory, Stranger Things and Jane Austen novels.</p></div><aside className="about-note"><span className="note-label">Currently learning</span><h3>From software to hardware</h3><p>Cloud infrastructure, computer hardware and the ways code interacts with physical devices.</p><div className="interest-list"><span>AI</span><span>Cloud</span><span>Electronics</span></div></aside></div><CodePreview /></section>
+    <section id="about" className="about-section"><div className="about-layout"><div><h2>About</h2><p>CS senior at Illinois Tech, interested in AI, backend systems and cloud infrastructure.</p><p>I’m curious about processors, microcontrollers and how software connects with hardware.</p></div></div></section>
   );
 }
 
