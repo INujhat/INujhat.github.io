@@ -33,25 +33,14 @@ export function Hero() {
     <div className="social">
     <a href="https://github.com/INujhat">GitHub </a>
     <a href="https://www.linkedin.com/in/nujhatmredula/">LinkedIn </a>
-    </div>
-    </div>
-    </section>
+    </div></div><div className="highlights"><div className="highlight"><strong>200+</strong><span>students taught robotics and coding</span></div><div className="highlight"><strong>Top 5</strong><span>Grainger Computing Innovation Prize finalist</span></div><div className="highlight"><strong>May 2027</strong><span>expected graduation from Illinois Tech</span></div></div></section>
   );
 }
 
 export function About() {
   return (
     <section id="about" className="about-section">
-    <div className="about-layout">
-    <div>
-    <h2>Hey, I’m Nujhat.</h2>
-    <p>I’m a Computer Science senior at Illinois Tech. I like figuring out how things work and building things from what I learn.</p>
-    <p>I’m interested in AI, backend development and software systems. Lately, I’ve been working with Python, React.js, TypeScript, Java and PostgreSQL while learning more about cloud infrastructure.</p>
-    <p>I’m also curious about computer hardware and gadgets, especially processors, microcontrollers and how they work with software.</p>
-    <p>Outside tech, I love <em>The Big Bang Theory</em>, <em>Stranger Things</em> and Jane Austen novels.</p>
-    </div>
-    </div>
-    </section>
+    <div className="about-layout"><div><h2>Hey, I’m Nujhat.</h2><p>I’m a Computer Science senior at Illinois Tech. I enjoy building software, learning how things work and exploring AI, backend systems and cloud infrastructure.</p><p>I’m also curious about processors, microcontrollers and gadgets. Outside tech, I love The Big Bang Theory, Stranger Things and Jane Austen novels.</p></div><aside className="about-note"><span className="note-label">Currently learning</span><h3>From software to hardware</h3><p>Cloud infrastructure, computer hardware and the ways code interacts with physical devices.</p><div className="interest-list"><span>AI</span><span>Cloud</span><span>Electronics</span></div></aside></div></section>
   );
 }
 
