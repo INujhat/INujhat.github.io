@@ -23,7 +23,7 @@ export function Hero() {
     <div className="hero-main">
     <h1>Nujhat Alam Mredula</h1>
     <h2>AI · Backend Engineering · Software Systems</h2>
-    <p>Exploring AI, cloud infrastructure and the intersection of software and hardware.</p>
+    <p>I build AI applications and backend systems. Graduating in May 2027 and open to software engineering roles.</p>
     <div className="actions">
     <a className="primary" href="#work">View projects </a>
     <a className="secondary" href="./resume.html">Resume </a>
@@ -50,20 +50,6 @@ export function About() {
     <p>I’m also curious about computer hardware and gadgets, especially processors, microcontrollers and how they work with software.</p>
     <p>Outside tech, I love <em>The Big Bang Theory</em>, <em>Stranger Things</em> and Jane Austen novels.</p>
     </div>
-    <div className="about-aside">
-    <blockquote>“What I cannot create, I do not understand.”<cite>— Richard Feynman</cite>
-    </blockquote>
-    <div className="working-with">
-    <div className="eyebrow">TECHNOLOGIES I’VE BEEN WORKING WITH</div>
-    <div className="tags">
-    <span className="tag">Python</span>
-    <span className="tag">React.js</span>
-    <span className="tag">TypeScript</span>
-    <span className="tag">Java</span>
-    <span className="tag">PostgreSQL</span>
-    </div>
-    </div>
-    </div>
     </div>
     </section>
   );
@@ -71,119 +57,7 @@ export function About() {
 
 export function Skills() {
   return (
-    <section id="stack">
-    <h2>Skills</h2>
-    <p className="intro">Tools I’ve used in my projects, coursework and work experience.</p>
-    <div className="skills stack-grid">
-    <article className="skill">
-    <h3>Programming languages</h3>
-    <p>Languages used in application development, data processing, coursework and systems programming.</p>
-    <div className="tags">
-    <span className="tag">Python</span>
-    <span className="tag">Java</span>
-    <span className="tag">C++</span>
-    <span className="tag">C#</span>
-    <span className="tag">TypeScript</span>
-    <span className="tag">JavaScript</span>
-    <span className="tag">SQL</span>
-    </div>
-    </article>
-    <article className="skill">
-    <h3>AI & machine learning</h3>
-    <p>Model development, evaluation, retrieval and computer vision.</p>
-    <div className="tags">
-    <span className="tag">PyTorch</span>
-    <span className="tag">U-Net</span>
-    <span className="tag">ONNX Runtime</span>
-    <span className="tag">NumPy</span>
-    <span className="tag">OpenAI API</span>
-    <span className="tag">RAG</span>
-    <span className="tag">Computer Vision</span>
-    </div>
-    </article>
-    <article className="skill">
-    <h3>Full-stack engineering</h3>
-    <p>Interactive web interfaces, asynchronous data retrieval and backend services.</p>
-    <div className="tags">
-    <span className="tag">React</span>
-    <span className="tag">FastAPI</span>
-    <span className="tag">REST APIs</span>
-    <span className="tag">HTML</span>
-    <span className="tag">CSS</span>
-    <span className="tag">Vite</span>
-    </div>
-    </article>
-    <article className="skill">
-    <h3>Data & geospatial systems</h3>
-    <p>Relational and document databases, spatial data and browser persistence.</p>
-    <div className="tags">
-    <span className="tag">PostgreSQL</span>
-    <span className="tag">MongoDB</span>
-    <span className="tag">Supabase</span>
-    <span className="tag">IndexedDB</span>
-    <span className="tag">Rasterio</span>
-    <span className="tag">MapLibre GL</span>
-    <span className="tag">NASA ASF API</span>
-    <span className="tag">GeoTIFF</span>
-    </div>
-    </article>
-    <article className="skill">
-    <h3>Developer infrastructure</h3>
-    <p>Version control, automated testing, packaging and deployment.</p>
-    <div className="tags">
-    <span className="tag">Git</span>
-    <span className="tag">GitHub</span>
-    <span className="tag">GitHub Actions</span>
-    <span className="tag">Docker</span>
-    <span className="tag">Linux</span>
-    <span className="tag">pytest</span>
-    <span className="tag">Vercel</span>
-    <span className="tag">GitHub Pages</span>
-    </div>
-    </article>
-    <article className="skill">
-    <h3>Physical & immersive computing</h3>
-    <p>Prototyping, spatial interaction and enterprise computing exposure.</p>
-    <div className="tags">
-    <span className="tag">Raspberry Pi</span>
-    <span className="tag">Unity</span>
-    <span className="tag">XR Interaction Toolkit</span>
-    <span className="tag">Meta Quest 3</span>
-    <span className="tag">IBM Z</span>
-    </div>
-    </article>
-    </div>
-    <div className="cloud-panel">
-    <div className="eyebrow">
-    <i className="live">
-    </i> ACTIVE LEARNING / CLOUD ENGINEERING</div>
-    <h3>Learning cloud infrastructure</h3>
-    <p>Building my understanding of cloud infrastructure, deployment pipelines and scalable AI services, with Avenry as a practical learning project.</p>
-    <div className="skills">
-    <article className="skill">
-    <h3>Amazon Web Services (AWS)</h3>
-    <p>Cloud foundations, compute, storage, networking and identity concepts. Continuing to explore deployment architecture and managed services.</p>
-    <div className="tags">
-    <span className="tag">AWS Cloud Foundations</span>
-    <span className="tag">EC2 concepts</span>
-    <span className="tag">S3 concepts</span>
-    <span className="tag">IAM concepts</span>
-    </div>
-    </article>
-    <article className="skill">
-    <h3>Cloud &amp; MLOps learning roadmap</h3>
-    <p>Exploring containerized workloads, automated satellite-data pipelines, model serving, monitoring and reproducible infrastructure. Currently exploring these concepts through hands-on projects.</p>
-    <div className="tags">
-    <span className="tag">Cloud architecture</span>
-    <span className="tag">CI/CD</span>
-    <span className="tag">ML inference</span>
-    <span className="tag">Observability</span>
-    <span className="tag">Infrastructure fundamentals</span>
-    </div>
-    </article>
-    </div>
-    </div>
-    </section>
+    <section id="stack"><h2>Skills</h2><div className="skills stack-grid"><article className="skill"><h3>Languages</h3><p>Python, TypeScript, Java, SQL</p></article><article className="skill"><h3>AI &amp; ML</h3><p>PyTorch, Computer Vision, ONNX Runtime, RAG, OpenAI API</p></article><article className="skill"><h3>Full-stack &amp; backend</h3><p>React.js, FastAPI, REST APIs, PostgreSQL, MongoDB</p></article><article className="skill"><h3>Tools &amp; infrastructure</h3><p>Git, GitHub Actions, Docker, Linux, pytest, Vercel</p></article></div><p>Currently learning: AWS deployment and ML infrastructure.</p></section>
   );
 }
 
@@ -192,38 +66,6 @@ export function Experience() {
     <section id="experience">
     <h2>Experience</h2>
     <article className="timeline">
-    <div className="date">Aug 2025 – May 2026</div>
-    <div>
-    <h3>IBM Z Student Ambassador</h3>
-    <div className="org">IBM</div>
-    <p>Explored IBM Z mainframe systems through IBM Z Xplore; introduced 20+ students to enterprise computing.</p>
-    </div>
-    </article>
-    <article className="timeline">
-    <div className="date">Jan 2024 – May 2026</div>
-    <div>
-    <h3>Robotics &amp; Programming Instructor</h3>
-    <div className="org">NEXPLORE Enrichment</div>
-    <p>Taught 200+ K–12 students programming, Edison robotics and drone building; led 20+ Build-a-Bot activities.</p>
-    </div>
-    </article>
-    <article className="timeline">
-    <div className="date">May – Jul 2025</div>
-    <div>
-    <h3>Makerspace Intern</h3>
-    <div className="org">Griffin Museum of Science and Industry</div>
-    <p>Guided Python/Raspberry Pi security-system prototypes and hardware/software debugging; demonstrated 3D printing and vinyl cutting.</p>
-    </div>
-    </article>
-    <article className="timeline">
-    <div className="date">Jun – Aug 2024</div>
-    <div>
-    <h3>Web Developer / Development Intern</h3>
-    <div className="org">Kigumi Group</div>
-    <p>Published and QA-reviewed four digital-safety modules reaching 500+ students.</p>
-    </div>
-    </article>
-    <article className="timeline">
     <div className="date">Oct 2025 – May 2026</div>
     <div>
     <h3>Advancement Ambassador</h3>
@@ -231,7 +73,23 @@ export function Experience() {
     <p>Managed alumni outreach and donor engagement records; contributed to team campaigns raising $20,000+ in four months.</p>
     </div>
     </article>
-    <article className="timeline">
+<article className="timeline">
+    <div className="date">Aug 2025 – May 2026</div>
+    <div>
+    <h3>IBM Z Student Ambassador</h3>
+    <div className="org">IBM</div>
+    <p>Explored IBM Z mainframe systems through IBM Z Xplore; introduced 20+ students to enterprise computing.</p>
+    </div>
+    </article>
+<article className="timeline">
+    <div className="date">Jan 2024 – May 2026</div>
+    <div>
+    <h3>Robotics &amp; Programming Instructor</h3>
+    <div className="org">NEXPLORE Enrichment</div>
+    <p>Taught 200+ K–12 students programming, Edison robotics and drone building; led 20+ Build-a-Bot activities.</p>
+    </div>
+    </article>
+<article className="timeline">
     <div className="date">Feb 2023 – Aug 2025</div>
     <div>
     <h3>Co-Founder &amp; Vice President</h3>
@@ -239,7 +97,22 @@ export function Experience() {
     <p>Interviewed 180+ students about EdTech needs, coordinated 6+ consultants and expanded engagement to 100+ students.</p>
     </div>
     </article>
-    </section>
+<article className="timeline">
+    <div className="date">May – Jul 2025</div>
+    <div>
+    <h3>Makerspace Intern</h3>
+    <div className="org">Griffin Museum of Science and Industry</div>
+    <p>Guided Python/Raspberry Pi security-system prototypes and hardware/software debugging; demonstrated 3D printing and vinyl cutting.</p>
+    </div>
+    </article>
+<article className="timeline">
+    <div className="date">Jun – Aug 2024</div>
+    <div>
+    <h3>Web Developer / Development Intern</h3>
+    <div className="org">Kigumi Group</div>
+    <p>Published and QA-reviewed four digital-safety modules reaching 500+ students.</p>
+    </div>
+    </article></section>
   );
 }
 
