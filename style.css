@@ -68,3 +68,20 @@ summary{cursor:pointer}
 @keyframes gentle-enter{from{transform:translateY(8px)}to{transform:translateY(0)}}
 @media(max-width:740px){.centered-hero{margin-top:15px;padding:36px 14px 16px;border-radius:16px}.centered-hero .hero-main{padding-bottom:22px}.highlight span{font-size:10px}.highlight{padding:8px 2px}.highlights{gap:4px}.about-layout{grid-template-columns:1fr;gap:20px}.about-note{padding:20px}.project,.project.feature,.project:not(.feature){padding:18px}.project.feature h3{font-size:23px}section:not(.hero){padding-block:32px}.contact-section{padding:22px!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Software logos and code preview */
+.highlights{grid-template-columns:repeat(2,minmax(0,1fr));max-width:600px}
+.tool-logo-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:24px 0 28px}
+.tool-logo{display:flex;min-width:0;min-height:84px;flex-direction:column;align-items:center;justify-content:center;gap:9px;border:1px solid #e8dfdc;border-radius:12px;background:#fffefa;padding:10px 4px;transition:transform .18s ease,background .18s ease}
+.tool-logo img{width:30px;height:30px;object-fit:contain}.tool-logo img[hidden]{display:none}.tool-logo span{font-size:11px;text-align:center}
+.code-preview{max-width:680px;margin:24px auto 0;border:1px solid #e3d5df;border-radius:12px;overflow:hidden;background:#fffdfa}
+.editor-title{display:flex;align-items:center;justify-content:space-between;background:#f1e6ed;color:#76526b;padding:12px 16px;font-size:12px;font-weight:600}
+.editor-title button{font:inherit;background:#fffdfa;color:#76526b;border:1px solid #d9c4d1;padding:5px 10px;border-radius:6px;cursor:pointer}
+.code-preview pre{min-height:190px;margin:0;padding:18px;overflow:auto;white-space:pre;color:#65425e;font:12px/1.8 ui-monospace,SFMono-Regular,Consolas,monospace}.code-preview code{font:inherit}
+.editor-footer{padding:10px 16px;border-top:1px solid #eee4e9;font-size:11px;color:#756773}
+.typing-caret{display:inline-block;width:2px;height:1em;vertical-align:text-bottom;background:#80516b;animation:typing-blink .8s steps(2,end) infinite}
+@keyframes typing-blink{50%{opacity:0}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(hover:hover){.tool-logo:hover{transform:translateY(-3px);background:#f7edf2}}
+@media(max-width:740px){.tool-logo-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tool-logo{min-height:75px}.code-preview pre{font-size:10px;padding:14px}}
+@media(prefers-reduced-motion:reduce){.typing-caret{animation:none}}
