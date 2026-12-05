@@ -23,7 +23,7 @@ export function Hero() {
     <div className="hero-main">
     <h1>Nujhat Alam Mredula</h1>
     <h2>AI · Backend Engineering · Software Systems</h2>
-    <p>I build AI applications and backend systems. Graduating in May 2027 and open to software engineering roles.</p>
+    <p>I enjoy building software and exploring how technology works.</p>
     <div className="actions">
     <a className="primary" href="#work">View projects </a>
     <a className="secondary" href="./resume.html">Resume </a>
