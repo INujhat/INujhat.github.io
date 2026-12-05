@@ -13,3 +13,6 @@
 header .brand{font-family:inherit;text-transform:none;letter-spacing:0;font-size:14px}.centered-hero{padding-top:64px}.centered-hero .hero-main{padding-bottom:42px}section:not(.hero){padding-block:38px}.contact-card{border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 0}.contact-card .eyebrow{font-family:inherit;letter-spacing:.4px}.contact-card strong{font-weight:500}.about-aside{padding-top:12px}@media(max-width:740px){.centered-hero{padding-top:40px}section:not(.hero){padding-block:30px}}
 /* Refined name typography */
 .centered-hero h1{font-size:clamp(30px,4.2vw,48px);letter-spacing:-.045em;font-weight:620}@media(max-width:740px){.centered-hero h1{font-size:clamp(28px,6.6vw,40px)}}
+
+/* Reliable section navigation in mobile and embedded browsers. */
+html{scroll-behavior:auto!important}#root[hidden],#static-portfolio[hidden]{display:none!important}header a,.actions a{pointer-events:auto;touch-action:manipulation}section[id]{scroll-margin-top:100px}
