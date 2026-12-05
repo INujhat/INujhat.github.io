@@ -1,1 +1,6 @@
-import React,{useState} from 'react';import{createRoot}from'react-dom/client';function Filters(){const[f,setF]=useState('All');const categories=['All','AI / Research','Software systems'];function choose(x){setF(x);document.querySelectorAll('[data-category]').forEach(el=>{el.hidden=x!=='All'&&el.dataset.category!==x})}return <div className="filters" aria-label="Filter projects">{categories.map(x=><button key={x} aria-pressed={x===f} onClick={()=>choose(x)}>{x}</button>)}</div>}const mount=document.getElementById('filters');if(mount)createRoot(mount).render(<Filters/>);
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import App from './App.jsx';
+import './style.css';
+
+createRoot(document.getElementById('root')).render(<App />);
