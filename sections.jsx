@@ -33,7 +33,7 @@ export function Hero() {
     <div className="social">
     <a href="https://github.com/INujhat">GitHub </a>
     <a href="https://www.linkedin.com/in/nujhatmredula/">LinkedIn </a>
-    </div></div><div className="highlights"><div className="highlight"><strong>200+</strong><span>students taught robotics and coding</span></div><div className="highlight"><strong>Top 5</strong><span>Grainger Computing Innovation Prize finalist</span></div><div className="highlight"><strong>May 2027</strong><span>expected graduation from Illinois Tech</span></div></div></section>
+    </div></div><div className="highlights"><div className="highlight"><strong>200+</strong><span>students taught robotics and coding</span></div><div className="highlight"><strong>Top 5</strong><span>Grainger Computing Innovation Prize finalist</span></div></div></section>
   );
 }
 
@@ -110,7 +110,7 @@ export function Education() {
     <section id="education">
     <h2>Education</h2>
     <h3>Illinois Institute of Technology</h3>
-    <p>B.S. Computer Science · Minor in Business · Expected May 2027</p>
+    <p>B.S. Computer Science · Minor in Business</p>
     <p>Dean’s List (Fall 2025)</p>
     <h3>Relevant coursework</h3>
     <div className="course-grid">
