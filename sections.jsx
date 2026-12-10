@@ -38,7 +38,7 @@ export function Hero() {
 
 export function About() {
   return (
-    <section id="about" className="about-section"><div className="about-layout"><div><h2>About</h2><p>CS senior at Illinois Tech, interested in AI, backend systems and cloud infrastructure.</p><p>I’m curious about processors, microcontrollers and how software connects with hardware.</p></div></div></section>
+    <section id="about" className="about-section"><div className="about-layout"><div><h2>Hey, I’m Nujhat.</h2><p>I’m a Computer Science senior at Illinois Tech. I like taking an idea apart, figuring out how it works, and building something with what I learn. That curiosity has led me to AI, backend engineering and cloud infrastructure.</p><p>Lately, I’ve been just as curious about what happens beneath the software — processors, microcontrollers and the electronics inside everyday gadgets. I’d love to build more things that bring code into the physical world.</p><p>When I’m not coding, you’ll probably find me watching <em>The Big Bang Theory</em> or <em>Stranger Things</em>, or reading Jane Austen.</p></div></div></section>
   );
 }
 
