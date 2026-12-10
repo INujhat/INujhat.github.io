@@ -185,8 +185,15 @@ export function PropertyDatabase() {
   );
 }
 
+export function PantryCo() {
+  return (
+    <article className="project" data-category="AI / Research" id="pantry-co"><h3>Pantry &amp; Co. — AI Grocery Agent</h3><p className="org">Individual extension of a CS415 team project</p><p>An AI grocery assistant for students that combines receipt scanning, pantry tracking, meal planning and shopping budgets.</p><div className="actions"><a className="primary" href="https://pantry-co-grocery-agent.vercel.app/" target="_blank" rel="noopener">Live app</a><a className="secondary" href="https://github.com/INujhat/grocery-agent-ai" target="_blank" rel="noopener">Source code</a></div><details className="case-details"><summary>How I built it</summary><div className="detail-inner"><p>Extended our Python and Streamlit team project with inventory-grounded AI using local Llama 3.2 through Ollama. My original contributions included receipt OCR, parsing, quantity fixes and regression tests.</p><p>The web version uses JavaScript, browser storage, Tesseract.js and a Vercel serverless endpoint for Google Gemini. It supports reviewed receipt imports, 15-day meal plans, ingredient lists and pantry-aware store comparisons.</p><p>Store prices are illustrative, not live. AI chat reads pantry context but does not directly change inventory.</p></div></details><div className="tags"><span className="tag">Python</span><span className="tag">JavaScript</span><span className="tag">Gemini API</span><span className="tag">Ollama</span><span className="tag">SQLite</span><span className="tag">Tesseract</span><span className="tag">Streamlit</span><span className="tag">Vercel</span></div></article>
+  );
+}
+
 const projects = [
   { id: 'Avenry', category: 'AI / Research', Component: Avenry },
+  { id: 'PantryCo', category: 'AI / Research', Component: PantryCo },
   { id: 'PriorityOS', category: 'Software systems', Component: PriorityOS },
   { id: 'AidTech', category: 'AI / Research', Component: AidTech },
   { id: 'PropertyDatabase', category: 'Software systems', Component: PropertyDatabase },
