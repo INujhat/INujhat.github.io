@@ -10,7 +10,7 @@ export function Header() {
     <a href="#experience">Experience</a>
     <a href="#education">Education</a>
     <a href="#contact">Contact</a>
-    <a href="./resume.html">Resume </a>
+    <a href="./resume.pdf">Resume </a>
     </nav>
     </header>
   );
@@ -25,7 +25,7 @@ export function Hero() {
     
     <div className="actions">
     <a className="primary" href="#work">View projects </a>
-    <a className="secondary" href="./resume.html">Resume </a>
+    <a className="secondary" href="./resume.pdf">Resume </a>
     <a className="secondary" href="#contact">Contact </a>
     </div>
     <div className="hero-location">Chicago, IL <span>·</span> Open to Chicago &amp; Germany, including hybrid roles</div>
@@ -125,7 +125,7 @@ export function Education() {
     <h3>Credentials</h3>
     <p>IBM SkillsBuild — Retrieval-Augmented Generation (RAG)</p>
     <div className="actions">
-    <a className="primary" href="./resume.html">Full resume </a>
+    <a className="primary" href="./resume.pdf">Full resume </a>
     <a className="secondary" href="https://www.linkedin.com/in/nujhatmredula/">Connect on LinkedIn </a>
     </div>
     </section>
@@ -159,7 +159,7 @@ export function Contact() {
     </div>
     <div className="actions">
     <a className="primary" href="mailto:alamnujhat9@gmail.com">Contact me </a>
-    <a className="secondary" href="./resume.html">View resume </a>
+    <a className="secondary" href="./resume.pdf">View resume </a>
     </div>
     </section>
   );

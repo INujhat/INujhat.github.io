@@ -85,3 +85,6 @@ summary{cursor:pointer}
 @media(hover:hover){.tool-logo:hover{transform:translateY(-3px);background:#f7edf2}}
 @media(max-width:740px){.tool-logo-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tool-logo{min-height:75px}.code-preview pre{font-size:10px;padding:14px}}
 @media(prefers-reduced-motion:reduce){.typing-caret{animation:none}}
+
+/* Keep the first-frame layout steady during page loading. */
+.centered-hero .hero-main{animation:none}
