@@ -23,7 +23,9 @@ for (const match of html.matchAll(/<link\b[^>]*\brel=["']stylesheet["'][^>]*>/gi
   html = html.replace(match[0], '<style>' + css + '</style>');
   inlined = true;
 }
-if (!inlined) {
+if (inlined) {
+  html = html.replace(/<style id="first-paint-css">[\s\S]*?<\/style>/, '');
+} else if (!html.includes('id="first-paint-css"')) {
   const css = await readFile('style.css', 'utf8');
   html = html.replace('</head>', '<style>' + css + '</style></head>');
 }
