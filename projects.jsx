@@ -191,8 +191,15 @@ export function PantryCo() {
   );
 }
 
+export function EvidenceLab() {
+  return (
+    <article className="project" data-category="AI / Research" id="evidencelab"><div className="eyebrow"><span>Active development</span></div><h3>EvidenceLab — LLM Reliability &amp; Evaluation Framework</h3><p className="org">AI Engineering · RAG · LLM Evaluation</p><p>An experimental RAG evaluation framework that tests how language models handle misleading user feedback, valid corrections and conflicting evidence. A 280-case benchmark, multi-turn inference, automated grading and human review are used to investigate sycophancy and factual reliability.</p><div className="actions"><a className="primary" href="https://evidencelab-nujhat.vercel.app/" target="_blank" rel="noopener">Live demo</a><a className="secondary" href="./evidencelab.html">Project details</a><a className="secondary" href="https://github.com/INujhat/EvidenceLab" target="_blank" rel="noopener">GitHub (private)</a></div><div className="tags"><span className="tag">Python</span><span className="tag">FastAPI</span><span className="tag">RAG</span><span className="tag">BM25</span><span className="tag">Ollama</span><span className="tag">Transformers.js</span><span className="tag">Docker</span></div></article>
+  );
+}
+
 const projects = [
   { id: 'Avenry', category: 'AI / Research', Component: Avenry },
+  { id: 'EvidenceLab', category: 'AI / Research', Component: EvidenceLab },
   { id: 'PantryCo', category: 'AI / Research', Component: PantryCo },
   { id: 'PriorityOS', category: 'Software systems', Component: PriorityOS },
   { id: 'AidTech', category: 'AI / Research', Component: AidTech },

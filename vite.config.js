@@ -7,7 +7,8 @@ export default defineConfig(({ isSsrBuild }) => ({
     rollupOptions: {
       input: {
         main: fileURLToPath(new URL('./index.html', import.meta.url)),
-        resume: fileURLToPath(new URL('./resume.html', import.meta.url))
+        resume: fileURLToPath(new URL('./resume.html', import.meta.url)),
+        evidencelab: fileURLToPath(new URL('./evidencelab.html', import.meta.url))
       }
     }
   }
