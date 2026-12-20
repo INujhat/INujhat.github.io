@@ -173,7 +173,7 @@ export function PantryCo() {
 
 export function EvidenceLab() {
   return (
-    <article className="project" data-category="AI / Research" id="evidencelab"><div className="eyebrow"><span>Active development</span></div><h3>Testing LLM reliability</h3><p>I designed 280 test cases to see when language models accept valid corrections and when they agree with misleading feedback.</p><div className="actions"><a className="primary" href="https://evidencelab-nujhat.vercel.app/" target="_blank" rel="noopener">Live demo</a><a className="secondary" href="./evidencelab.html">Project details</a><a className="secondary" href="https://github.com/INujhat/EvidenceLab" target="_blank" rel="noopener">GitHub</a></div><div className="tags"><span className="tag">Python</span><span className="tag">FastAPI</span><span className="tag">PostgreSQL</span><span className="tag">pgvector</span><span className="tag">RAG</span><span className="tag">BM25</span><span className="tag">Ollama</span><span className="tag">Transformers.js</span><span className="tag">Docker</span></div></article>
+    <article className="project" data-category="AI / Research" id="evidencelab"><div className="eyebrow"><span>Active development</span></div><h3>Testing LLM reliability</h3><p>A 280-case benchmark uses BM25 retrieval and automated grading to test whether LLMs follow evidence when users challenge their answers.</p><div className="actions"><a className="secondary" href="https://github.com/INujhat/EvidenceLab" target="_blank" rel="noopener">GitHub</a></div><div className="tags"><span className="tag">Python</span><span className="tag">FastAPI</span><span className="tag">RAG</span><span className="tag">BM25</span><span className="tag">Ollama</span></div></article>
   );
 }
 
