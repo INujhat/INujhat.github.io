@@ -11,7 +11,14 @@ export function Header() {
     <a href="#education">Education</a>
     <a href="#contact">Contact</a>
     <a href="./resume.pdf">Resume </a>
-    </nav>
+    <details className="compact"><summary>Menu</summary><div>
+    <a href="#about">About</a>
+    <a href="#work">Projects</a>
+    <a href="#stack">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+    </div></details></nav>
     </header>
   );
 }
