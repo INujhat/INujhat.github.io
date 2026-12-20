@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 export function Avenry() {
   return (
     <article className="project feature" data-category="AI / Research" id="avenry">
-    <h3>Avenry — AI &amp; Geospatial Intelligence Platform</h3>
+    <h3>Avenry — AI &amp; Geospatial Intelligence Platform</h3><p>Avenry maps surface water in Sentinel-1 radar imagery using a U-Net model trained in PyTorch. Analysts can search satellite records by location and date, compare predictions with hand-labeled maps, and measure water coverage in flood-affected areas.</p>
     
     <div className="actions">
     <a className="primary" href="https://avenry-earth-intelligence.vercel.app/" target="_blank" rel="noopener">Live platform </a>
@@ -24,14 +24,14 @@ export function Avenry() {
     </figure>
     </div>
     <div className="case-copy">
-    <p>Search Sentinel-1 radar images by location and date and explore surface water detection with a U-Net model.</p>
+    
     <details className="case-details">
     <summary>Explore technical implementation</summary>
     <div className="avenry-tech">
-<div><h4>Frontend and satellite data</h4><p>React and TypeScript interface for searching Sentinel-1 records through NASA ASF and exploring them with MapLibre.</p></div>
-<div><h4>Machine learning</h4><p>Trained a PyTorch U-Net using dual-channel radar inputs. Evaluated segmentation with IoU, Dice/F1, precision and recall across separate events.</p></div>
-<div><h4>Backend and deployment</h4><p>FastAPI endpoints, ONNX inference infrastructure, browser persistence and Vercel deployment.</p></div>
-</div><p>The research interface and evaluation tools are live. Production satellite inference and broader model validation are still in development.</p></details></div>
+<div><h4>Satellite data</h4><p>A React and TypeScript interface queries NASA’s Alaska Satellite Facility archive and displays scene footprints and radar imagery in MapLibre.</p></div>
+<div><h4>Model training and evaluation</h4><p>Trained a U-Net on dual-channel radar data (VV and VH). The eight-scene pilot used separate flood events for training, validation and testing. IoU, precision, recall and Dice scores measure how closely predictions match reference labels.</p></div>
+<div><h4>Inference and export</h4><p>FastAPI handles local analysis jobs. ONNX Runtime runs the model in the browser on sample scenes. GeoTIFF exports preserve map coordinates for further analysis in GIS tools.</p></div>
+</div></details></div>
     <div className="tags">
     <span className="tag">Python</span>
     <span className="tag">TypeScript</span>
@@ -146,7 +146,7 @@ export function PropertyDatabase() {
 
 export function PantryCo() {
   return (
-    <article className="project" data-category="AI / Research" id="pantry-co"><h3>Grocery tracking and meal planning</h3><p>For our HCI class, I built receipt scanning with OCR in a Python and Streamlit app backed by SQLite. I later integrated the Gemini API into the web app so the LLM could suggest meals from pantry items.</p><div className="actions"><a className="primary" href="https://pantry-co-grocery-agent.vercel.app/" target="_blank" rel="noopener">Live app</a><a className="secondary" href="https://github.com/INujhat/grocery-agent-ai" target="_blank" rel="noopener">Source code</a></div><details className="case-details"><summary>How I built it</summary><div className="detail-inner"><p>Users can correct item names and quantities before saving. The web app reads receipts with Tesseract.js and sends pantry items and recent messages to a serverless chat endpoint. Store prices are estimates.</p></div></details><div className="tags"><span className="tag">Python</span><span className="tag">Streamlit</span><span className="tag">OCR</span><span className="tag">SQLite</span><span className="tag">Gemini API</span><span className="tag">JavaScript</span></div></article>
+    <article className="project" data-category="AI / Research" id="pantry-co"><h3>Grocery tracking and meal planning</h3><p>Built a Python and Streamlit app for an HCI course that extracts grocery items from receipts with OCR and stores them in SQLite. Integrated the Gemini API for LLM-based meal planning tailored to each user’s inventory.</p><div className="actions"><a className="primary" href="https://pantry-co-grocery-agent.vercel.app/" target="_blank" rel="noopener">Live app</a><a className="secondary" href="https://github.com/INujhat/grocery-agent-ai" target="_blank" rel="noopener">Source code</a></div><details className="case-details"><summary>How I built it</summary><div className="detail-inner"><p>Users review scanned items before saving them. The web app uses Tesseract.js for OCR and sends inventory data and recent messages to Gemini through a serverless API.</p></div></details><div className="tags"><span className="tag">Python</span><span className="tag">Streamlit</span><span className="tag">OCR</span><span className="tag">SQLite</span><span className="tag">Gemini API</span><span className="tag">JavaScript</span></div></article>
   );
 }
 
