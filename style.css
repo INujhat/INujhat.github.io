@@ -173,3 +173,41 @@ main .timeline h3{margin-bottom:4px}
  main .highlight span{font-size:12px}
 }
 @media(max-width:359px){main .centered-hero .actions a{font-size:12px;padding-inline:6px}body header nav{gap:9px}}
+
+/* A single italic face for titles; keep reading text and controls upright. */
+:root{--heading:Georgia,"Iowan Old Style","Liberation Serif","Times New Roman",serif}
+body header .brand,main h1,main h2:not(.centered-hero h2),main h3{
+ font-family:var(--heading)!important;font-style:italic;font-weight:700;color:#432f3c;
+ text-wrap:balance
+}
+body header .brand{font-size:20px;line-height:1.35;letter-spacing:-.025em}
+main .centered-hero h1,main.evidence-page h1{
+ font-size:clamp(29px,4vw,43px);font-weight:700;letter-spacing:-.025em;line-height:1.2;margin:12px 0 14px
+}
+main h2:not(.centered-hero h2),main .about-layout h2{
+ font-size:clamp(24px,2.6vw,28px);line-height:1.3;font-weight:700;letter-spacing:-.02em;margin:0 0 20px
+}
+main .centered-hero h2{font-style:normal;font-weight:400;font-size:14px;line-height:1.6}
+main :is(h3,.timeline h3,.about-note h3),#work .project h3,#work .project.feature h3{
+ font-size:19px;line-height:1.4;letter-spacing:-.012em;font-weight:700;margin:0 0 12px;color:#432f3c
+}
+main .timeline h3{margin-bottom:5px}
+main p,main .intro,main .about-copy p,main .case-copy p,main .detail-inner p,#work .project p:not(.org),main .timeline p:not(.org){
+ font-family:var(--type);font-size:14px;line-height:1.75;font-weight:400;font-style:normal;max-width:72ch;text-wrap:pretty
+}
+main .hero p,main .contact-section>p{text-align:inherit}
+main>section:not(.hero):not(.contact-section){padding-block:clamp(38px,5vw,62px)}
+#work .projects{gap:clamp(18px,2.4vw,28px)}
+#work .projects .project{padding:clamp(20px,2.5vw,30px)}
+#work .project p{margin-bottom:14px}
+#work .project .actions{margin:6px 0 16px}
+#work .project>.tags{padding-top:20px;gap:7px}
+#work .filters{margin:0 0 24px}
+main .timeline{padding-block:24px}
+@media(max-width:520px){
+ body header .brand{font-size:18px}
+ main .centered-hero h2{font-size:13px}
+ main .centered-hero h1{font-size:clamp(25px,7.2vw,32px)}
+ #work .project h3,#work .project.feature h3,main :is(h3,.timeline h3,.about-note h3){font-size:18px}
+ #work .project>.tags{padding-top:14px}
+}
