@@ -67,27 +67,7 @@ export function PriorityOS() {
     <span>In development</span>
     </div>
     
-    <h3>PriorityOS</h3>
-    <div className="case-copy">
-    <h4>What it is</h4>
-    <p>PriorityOS is a productivity application designed to make daily tasks easier to capture, organize and update. It is intended as a foundation for future intelligent planning and prioritization, rather than a finished AI assistant.</p>
-    <details className="case-details">
-    <summary>How I built it</summary>
-    <div className="detail-inner">
-    <h4>My contribution</h4>
-    <p>I developed the React and TypeScript task dashboard, implemented create, edit and delete operations through FastAPI REST endpoints, and wrote pytest API tests. I also designed a Supabase PostgreSQL schema and row-level security policies to support per-user data access.</p>
-    <h4>Current status</h4>
-    <p>The task-management interface and API are built. Database integration and intelligent planning are still in development.</p>
-    </div>
-    </details>
-    </div>
-    <details>
-    <summary>Technical implementation</summary>
-    <ul>
-    <li>Designed Supabase PostgreSQL schema with row-level security for per-user access.</li>
-    </ul>
-    </details>
-    <div className="tags">
+    <h3>Full-stack task manager</h3><p>I built a React dashboard for adding, editing and deleting tasks, with a FastAPI backend and API tests in pytest.</p><details className="case-details"><summary>How I built it</summary><div className="detail-inner"><p>I designed a PostgreSQL schema with row-level security so each user can access their own tasks. I’m still connecting the database.</p></div></details><div className="tags">
     <span className="tag">React</span>
     <span className="tag">TypeScript</span>
     <span className="tag">FastAPI</span>
@@ -187,13 +167,13 @@ export function PropertyDatabase() {
 
 export function PantryCo() {
   return (
-    <article className="project" data-category="AI / Research" id="pantry-co"><h3>Pantry &amp; Co. — AI Grocery Agent</h3><p className="org">Individual extension of a CS415 team project</p><p>An LLM-integrated grocery agent for students, combining receipt OCR, inventory-aware chat, meal planning and shopping budgets.</p><div className="actions"><a className="primary" href="https://pantry-co-grocery-agent.vercel.app/" target="_blank" rel="noopener">Live app</a><a className="secondary" href="https://github.com/INujhat/grocery-agent-ai" target="_blank" rel="noopener">Source code</a></div><details className="case-details"><summary>How I built it</summary><div className="detail-inner"><p>Extended our Python and Streamlit team project with local LLM inference using Llama 3.2 via Ollama, grounding responses in SQLite inventory records. My original contributions included receipt OCR, parsing, quantity fixes and regression tests.</p><p>Integrated Google Gemini through a Vercel serverless API, using structured pantry records, shopping lists, meal plans and recent conversation history as LLM context. The JavaScript frontend uses Tesseract.js for receipt OCR and browser storage for persistent inventory. It supports reviewed receipt imports, 15-day meal plans and pantry-aware store comparisons.</p><p>Store prices are illustrative, not live. LLM responses are grounded in pantry context; inventory updates remain user-controlled.</p></div></details><div className="tags"><span className="tag">Python</span><span className="tag">JavaScript</span><span className="tag">Gemini API</span><span className="tag">Ollama</span><span className="tag">SQLite</span><span className="tag">Tesseract</span><span className="tag">Streamlit</span><span className="tag">Vercel</span></div></article>
+    <article className="project" data-category="AI / Research" id="pantry-co"><h3>Grocery tracking and meal planning</h3><p>I added receipt scanning and a chat feature that suggests meals using groceries you already have.</p><div className="actions"><a className="primary" href="https://pantry-co-grocery-agent.vercel.app/" target="_blank" rel="noopener">Live app</a><a className="secondary" href="https://github.com/INujhat/grocery-agent-ai" target="_blank" rel="noopener">Source code</a></div><details className="case-details"><summary>How I built it</summary><div className="detail-inner"><p>For our CS415 team project, I worked on receipt scanning, quantity corrections and tests. I later connected Llama 3.2 to our SQLite inventory through Ollama.</p><p>My web version uses Tesseract.js to read receipts and Gemini to suggest meals. You review items before saving them. Store prices are estimates.</p></div></details><div className="tags"><span className="tag">Python</span><span className="tag">JavaScript</span><span className="tag">Gemini API</span><span className="tag">Ollama</span><span className="tag">SQLite</span><span className="tag">Tesseract</span><span className="tag">Streamlit</span><span className="tag">Vercel</span></div></article>
   );
 }
 
 export function EvidenceLab() {
   return (
-    <article className="project" data-category="AI / Research" id="evidencelab"><div className="eyebrow"><span>Active development</span></div><h3>EvidenceLab — LLM Reliability &amp; Evaluation Framework</h3><p className="org">AI Engineering · RAG · LLM Evaluation</p><p>I started EvidenceLab to see whether LLMs stick to the evidence when their answers are challenged. I’m building a RAG evaluation framework with a 280-case benchmark and experimenting with larger language models to study sycophancy, factual grounding and correction acceptance.</p><div className="actions"><a className="primary" href="https://evidencelab-nujhat.vercel.app/" target="_blank" rel="noopener">Live demo</a><a className="secondary" href="./evidencelab.html">Project details</a><a className="secondary" href="https://github.com/INujhat/EvidenceLab" target="_blank" rel="noopener">GitHub</a></div><div className="tags"><span className="tag">Python</span><span className="tag">FastAPI</span><span className="tag">PostgreSQL</span><span className="tag">pgvector</span><span className="tag">RAG</span><span className="tag">BM25</span><span className="tag">Ollama</span><span className="tag">Transformers.js</span><span className="tag">Docker</span></div></article>
+    <article className="project" data-category="AI / Research" id="evidencelab"><div className="eyebrow"><span>Active development</span></div><h3>Testing LLM reliability</h3><p>I designed 280 test cases to see when language models accept valid corrections and when they agree with misleading feedback.</p><div className="actions"><a className="primary" href="https://evidencelab-nujhat.vercel.app/" target="_blank" rel="noopener">Live demo</a><a className="secondary" href="./evidencelab.html">Project details</a><a className="secondary" href="https://github.com/INujhat/EvidenceLab" target="_blank" rel="noopener">GitHub</a></div><div className="tags"><span className="tag">Python</span><span className="tag">FastAPI</span><span className="tag">PostgreSQL</span><span className="tag">pgvector</span><span className="tag">RAG</span><span className="tag">BM25</span><span className="tag">Ollama</span><span className="tag">Transformers.js</span><span className="tag">Docker</span></div></article>
   );
 }
 
